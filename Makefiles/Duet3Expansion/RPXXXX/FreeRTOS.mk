@@ -10,7 +10,7 @@ RTOS_SRC_PORTABLE = $(RTOS_SRC)/portable/GCC/ARM_CM33_NTZ/non_secure
 endif
 
 
-RTOS_CONFIG_INCLUDE = CoreN2G/src/RP2040/FreeRTOSConfig
+RTOS_CONFIG_INCLUDE = $(RTOS_SRC)/include
 
 
 
